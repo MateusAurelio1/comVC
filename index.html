@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f2eb">
+  <meta name="description" content="Um álbum para guardar a história de vocês.">
+  <title>8 meses com você</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="M&M, início">M&amp;M <span>♥</span></a>
+    <nav aria-label="Navegação principal">
+      <a href="#historia">Nossa história</a>
+      <a href="#album">Álbum</a>
+    </nav>
+    <a class="top-cta" href="#album">Ver lembranças <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="sparkle">✳</span> uma história que é só nossa</p>
+        <h1>8 meses<br><em>com você.</em></h1>
+        <p class="hero-text">Desde aquele primeiro “sim”, cada momento ao seu lado virou uma lembrança que eu quero guardar para sempre.</p>
+        <a class="button" href="#historia">Relembrar nossa história <span>↓</span></a>
+        <div class="hero-note"><span class="heart-doodle">♡</span><span>feito com amor,<br>para o meu amor</span></div>
+      </div>
+      <div class="hero-art" aria-label="Moldura para a foto favorita de vocês">
+        <div class="sun-shape"></div>
+        <div class="photo-frame hero-photo">
+          <img src="fotos/pedido-01.jpg" alt="O beijo no dia do pedido de namoro">
+          <span class="photo-label">O nosso dia 0</span>
+        </div>
+        <span class="orbit-heart">♥</span>
+        <span class="little-star star-one">✳</span>
+        <span class="little-star star-two">✦</span>
+        <span class="date-sticker">8<br><small>meses</small></span>
+      </div>
+      <a class="scroll-cue" href="#historia"><span></span> role para ver</a>
+    </section>
+
+    <section class="intro section-wrap" id="historia">
+      <h2>O melhor capítulo<br>é <em>com você.</em></h2>
+      <p class="intro-text">Tem o dia em que tudo começou, os momentos simples que viraram especiais e todas as histórias que ainda vamos viver. Aqui começa o nosso álbum.</p>
+      <div class="intro-rule"><span>♥</span></div>
+    </section>
+
+    <section class="album section-wrap" id="album">
+      <div class="section-heading">
+        <div><p class="eyebrow">guardados no coração</p><h2>Nossas <em>memórias</em></h2></div>
+        <p class="album-count"><span id="memory-count">0</span> fotos<br>e uma vida pela frente</p>
+      </div>
+      <div class="photo-viewer" aria-label="Álbum de fotos">
+        <div class="viewer-heading" aria-live="polite">
+          <div><p class="eyebrow" id="viewer-kicker">bloco 01</p><h3 id="viewer-title">Antes de começarmos a namorar</h3></div>
+          <p class="viewer-counter" id="viewer-counter">Fotos 01–03 de 16</p>
+        </div>
+        <div class="viewer-stage" id="viewer-stage" aria-live="polite"></div>
+        <div class="viewer-controls">
+          <button class="viewer-button" id="viewer-prev" type="button" aria-label="Ver fotos anteriores">← <span>Anterior</span></button>
+          <p class="viewer-page"><span id="viewer-current">01</span><span class="viewer-page-divider">/</span><span id="viewer-total">08</span></p>
+          <button class="viewer-button viewer-button-next" id="viewer-next" type="button" aria-label="Ver próximas fotos"><span>Próximas</span> →</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <span class="closing-heart">♡</span>
+      <p class="eyebrow">e isso é só o começo</p>
+      <h2>Que venham muitos<br>outros <em>meses com você.</em></h2>
+      <p>Te amo. Feliz 8 meses para nós!</p>
+      <div class="closing-scribble">∞</div>
+    </section>
+  </main>
+
+  <footer><span>feito com ♥ e muitas saudades boas</span><span>8 meses com você · <span id="year"></span></span></footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Visualização da lembrança">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Fechar">×</button>
+    <img id="lightbox-image" alt="">
+    <div class="lightbox-caption"><p id="lightbox-date"></p></div>
+  </dialog>
+</body>
+</html>
